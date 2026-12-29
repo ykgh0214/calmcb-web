@@ -23,12 +23,14 @@
 <article>
 <h2 id="connect">「レジに接続できません」と出る</h2>
 <p>次の順に確かめてください。</p>
-<ol><li>レジ端末の電源が入っていて、レジアプリが開いているか</li><li>レジ端末と iPad が、同じネットワーク（Wi-Fi など）につながっているか</li><li>iPad の <b class="k">レジの接続先</b> の番号が、レジの <b class="k">設定</b> → <b class="k">端末設定</b> → <b class="k">カスタマーディスプレイ</b> の番号と同じか</li></ol>
-<p>確かめたら、メニューの <b class="k">再接続</b> を押してください。</p>
+<ol><li>レジ端末の電源が入っていて、スマレジアプリが開いているか</li><li>レジ端末と iPad が、同じネットワーク（Wi-Fi など）につながっているか</li><li>iPad の <b class="k">レジの接続先</b> の番号が、レジの <b class="k">設定</b> → <b class="k">端末設定</b> → <b class="k">カスタマーディスプレイ</b> の番号と同じか</li></ol>
+<p>確認が済んだら、iPad のメニューを開きます。<br><span style="white-space:nowrap"><b class="k">再接続</b> を押してください。</span></p>
 <figure class="ipad"><a href="img/ipad-ng.webp" target="_blank" rel="noopener"><img src="img/ipad-ng.webp" width="1230" height="1770" alt="iPad のメニュー。上に「レジに接続できません」と出て、中ほどに「再接続」ボタンがある" loading="lazy"></a></figure>
 <p>レジの番号は、ネットワークの機器を入れ替えたときなどに変わることがあります。変わったときは、QRコードを読み取り直してください。</p>
 <h2 id="amount">表示中に金額が変わらなくなった</h2>
-<p>レジ端末がスリープすると、接続が切れることがあります。レジアプリを開くと、自動でつながり直します。</p>
+<p>レジ端末との通信が切れると、画面の右下に斜線の入ったレジのマークが薄く表示されます。</p>
+<figure class="land"><div style="position:relative;border:1px solid var(--line);overflow:hidden;border-radius:10px"><img src="img/ipad-display.webp" width="1770" height="1230" alt="通信が切れたときのお客様向け画面の例。右下にレジのマークが表示されている"><svg aria-hidden="true" stroke="#201d18" style="position:absolute;right:3.6%;bottom:2.8%;width:2.78%;opacity:.22" viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"> <rect x="7" y="3.5" width="10" height="6" rx="1"/> <path d="M5.5 12.5h13l1.5 4.5H4z"/> <rect x="3.5" y="17" width="17" height="3.5" rx="1"/> <line x1="2.5" y1="2" x2="21.5" y2="22"/> </svg></div><figcaption style="display:flex;align-items:center;justify-content:flex-end;gap:10px;margin-top:8px;font-size:.9em;color:var(--sub)">画面右下のマーク（拡大）<svg aria-hidden="true" stroke="#4A6172" style="width:38px;flex:none" viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"> <rect x="7" y="3.5" width="10" height="6" rx="1"/> <path d="M5.5 12.5h13l1.5 4.5H4z"/> <rect x="3.5" y="17" width="17" height="3.5" rx="1"/> <line x1="2.5" y1="2" x2="21.5" y2="22"/> </svg></figcaption></figure>
+<p>レジ端末がスリープすると、接続が切れることがあります。スマレジアプリを開くと、自動でつながり直します。</p>
 <p>会計の正しい金額は、レジ端末とレシートで確かめてください。</p>
 <h2 id="content">画像や動画が変わらない</h2>
 <ol><li>管理画面の <b class="k">店舗</b> で、その店舗の「配信」を見ます。<ul><li>「配信済み」：iPad のメニューで <b class="k">データ同期</b> を押します。</li><li>「配信中」：しばらく待ちます。</li><li>「要対応」：「要対応」を押すと理由が出ます。横のボタンで配信し直せます。</li><li>「未配信」：ディスプレイマスタの <b class="k">適用店舗</b> で、その店舗が選ばれているか確かめます。</li></ul></li></ol>
@@ -40,6 +42,7 @@
 <p>形式（JPEG・PNG・MP4）と大きさ（画像10MB・動画60MB）を確かめてください。合計が1GBを超える場合は、使っていないファイルを削除してください。</p>
 <h2 id="login">ログインできない</h2>
 <div class="scroll"><table><thead><tr><th scope="col">表示</th><th scope="col">すること</th></tr></thead><tbody><tr><th scope="row">利用権限がありません</th><td>オーナーに、<b class="k">ユーザー</b> で利用の許可を依頼する</td></tr><tr><th scope="row">利用できる店舗が割り当てられていません</th><td>スマレジのスタッフの設定で、取扱店舗を確かめる</td></tr><tr><th scope="row">ログインの時間が切れました</th><td>もう一度ログインする</td></tr></tbody></table></div>
+<p style="font-size:.93em;color:var(--sub)">※ オーナーは、スマレジ管理画面の右上のメニューから「スタッフ管理」を開いたときに、一覧で「管理者」と表示されるスタッフです。カスタマくんの役割「管理者」とは異なります。</p>
 <p>違う契約でログインしてしまう場合は、ブラウザでスマレジからログアウトしてから、もう一度ログインしてください。</p>
 <h2 id="stopped">「利用停止中」と出る</h2>
 <p>管理画面で、この iPad の登録が解除されています。画面の右上を10回続けてタップし、<b class="k">ログインし直す</b> を押してください。</p>
